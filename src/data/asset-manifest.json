@@ -1,0 +1,162 @@
+{
+  "personal-portrait": {
+    "id": "personal-portrait",
+    "src": "/portfolio/personal/shruti-portrait-cutout.png",
+    "width": 765,
+    "height": 1024
+  },
+  "re-vasudha-launch": {
+    "id": "re-vasudha-launch",
+    "src": "/portfolio/real-estate/vasudha-homes-launch.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpeg"
+  },
+  "re-vasudha-properties": {
+    "id": "re-vasudha-properties",
+    "src": "/portfolio/real-estate/vasudha-homes-properties.png",
+    "width": 1122,
+    "height": 1402,
+    "format": "png"
+  },
+  "re-vasudha-investment": {
+    "id": "re-vasudha-investment",
+    "src": "/portfolio/real-estate/vasudha-homes-investment.jpg",
+    "width": 1122,
+    "height": 1402,
+    "format": "jpeg"
+  },
+  "id-c1-01": {
+    "id": "id-c1-01",
+    "src": "/portfolio/interior-design/carousel-1/slide-01.png",
+    "width": 1080,
+    "height": 1080,
+    "format": "png"
+  },
+  "id-c1-02": {
+    "id": "id-c1-02",
+    "src": "/portfolio/interior-design/carousel-1/slide-02.png",
+    "width": 1080,
+    "height": 1080,
+    "format": "png"
+  },
+  "id-c1-03": {
+    "id": "id-c1-03",
+    "src": "/portfolio/interior-design/carousel-1/slide-03.png",
+    "width": 1080,
+    "height": 1080,
+    "format": "png"
+  },
+  "id-c1-04": {
+    "id": "id-c1-04",
+    "src": "/portfolio/interior-design/carousel-1/slide-04.png",
+    "width": 1080,
+    "height": 1080,
+    "format": "png"
+  },
+  "id-c1-05": {
+    "id": "id-c1-05",
+    "src": "/portfolio/interior-design/carousel-1/slide-05.png",
+    "width": 1080,
+    "height": 1080,
+    "format": "png"
+  },
+  "id-c2-01": {
+    "id": "id-c2-01",
+    "src": "/portfolio/interior-design/carousel-2/slide-01.png",
+    "width": 1080,
+    "height": 1350,
+    "format": "png"
+  },
+  "id-c2-02": {
+    "id": "id-c2-02",
+    "src": "/portfolio/interior-design/carousel-2/slide-02.png",
+    "width": 1080,
+    "height": 1350,
+    "format": "png"
+  },
+  "id-c2-03": {
+    "id": "id-c2-03",
+    "src": "/portfolio/interior-design/carousel-2/slide-03.png",
+    "width": 1080,
+    "height": 1350,
+    "format": "png"
+  },
+  "id-c2-04": {
+    "id": "id-c2-04",
+    "src": "/portfolio/interior-design/carousel-2/slide-04.png",
+    "width": 1080,
+    "height": 1350,
+    "format": "png"
+  },
+  "id-c2-05": {
+    "id": "id-c2-05",
+    "src": "/portfolio/interior-design/carousel-2/slide-05.png",
+    "width": 1080,
+    "height": 1350,
+    "format": "png"
+  },
+  "bi-gjchowk-1": {
+    "id": "bi-gjchowk-1",
+    "src": "/portfolio/brand-identity/gj-chowk-taste-of-gujarat.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "webp"
+  },
+  "bi-gjchowk-2": {
+    "id": "bi-gjchowk-2",
+    "src": "/portfolio/brand-identity/gj-chowk-must-try-delights.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpeg"
+  },
+  "bi-rnr-1": {
+    "id": "bi-rnr-1",
+    "src": "/portfolio/brand-identity/roll-n-roll-memories.png",
+    "width": 1080,
+    "height": 1350,
+    "format": "png"
+  },
+  "bi-rnr-2": {
+    "id": "bi-rnr-2",
+    "src": "/portfolio/brand-identity/roll-n-roll-celebration.png",
+    "width": 1921,
+    "height": 2400,
+    "format": "png"
+  },
+  "pa-electrolux": {
+    "id": "pa-electrolux",
+    "src": "/portfolio/product-advertising/electrolux-bliss-home.jpg",
+    "width": 1080,
+    "height": 1350,
+    "format": "jpeg"
+  },
+  "pa-knob-z013": {
+    "id": "pa-knob-z013",
+    "src": "/portfolio/product-advertising/hardware-knob-z013.png",
+    "width": 1254,
+    "height": 1254,
+    "format": "png"
+  },
+  "pa-grembar-1": {
+    "id": "pa-grembar-1",
+    "src": "/portfolio/product-advertising/grembar-crafted-distinction.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "pa-grembar-2": {
+    "id": "pa-grembar-2",
+    "src": "/portfolio/product-advertising/grembar-embroidered-loafers.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "pa-maa-homes": {
+    "id": "pa-maa-homes",
+    "src": "/portfolio/product-advertising/maa-homes-flower-rack.jpg",
+    "width": 1080,
+    "height": 1080,
+    "format": "jpeg"
+  }
+}
